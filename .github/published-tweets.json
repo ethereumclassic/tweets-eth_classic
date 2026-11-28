@@ -1011,9 +1011,16 @@
     "queuedAt": "2026-11-27T23:01:54.741Z"
   },
   "tweets/261127-0322-add-tweet-with-media-scarce-like-gold-2107m.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-11-28T16:00:00.000Z",
-    "queuedAt": "2026-11-27T23:04:02.932Z"
+    "queuedAt": "2026-11-27T23:04:02.932Z",
+    "claimedAt": "2026-11-28T16:01:00.286Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/141033868138",
+    "publishedAt": "2026-11-28T16:01:01.282Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2126707944888713262"
+    ],
+    "pullRequest": 438
   },
   "tweets/261127-0346-add-tweet-with-media-your-weekend-listen-quantum.tweet": {
     "status": "pending",
