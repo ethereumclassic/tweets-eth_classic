@@ -1023,9 +1023,17 @@
     "pullRequest": 438
   },
   "tweets/261127-0346-add-tweet-with-media-your-weekend-listen-quantum.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-11-29T16:00:00.000Z",
-    "queuedAt": "2026-11-27T07:05:39.152Z"
+    "queuedAt": "2026-11-27T07:05:39.152Z",
+    "claimedAt": "2026-11-29T16:01:05.721Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/141404832384",
+    "publishedAt": "2026-11-29T16:01:24.092Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2127070426820141166",
+      "https://x.com/eth_classic/status/2127070428736987218"
+    ],
+    "pullRequest": 439
   },
   "tweets/261128-0153-add-reply-isangheon674276-keep-building-keep-progressing-keep.tweet": {
     "status": "published",
