@@ -1058,5 +1058,10 @@
       "https://x.com/eth_classic/status/2126753268965716009"
     ],
     "pullRequest": 441
+  },
+  "tweets/261130-0343-add-retweet-etchebeblock-new-tooling-keeps-shipping-on.tweet": {
+    "status": "pending",
+    "scheduled": "2026-11-30T17:30:00.000Z",
+    "queuedAt": "2026-11-30T05:15:29.337Z"
   }
 }
