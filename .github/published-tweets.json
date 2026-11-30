@@ -1068,8 +1068,15 @@
     "pullRequest": 441
   },
   "tweets/261130-0343-add-retweet-etchebeblock-new-tooling-keeps-shipping-on.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-11-30T17:30:00.000Z",
-    "queuedAt": "2026-11-30T05:15:29.337Z"
+    "queuedAt": "2026-11-30T05:15:29.337Z",
+    "claimedAt": "2026-11-30T17:31:04.181Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/142043787188",
+    "publishedAt": "2026-11-30T17:31:04.800Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2127455384600248388"
+    ],
+    "pullRequest": 442
   }
 }
