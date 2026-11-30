@@ -1006,9 +1006,17 @@
     "pullRequest": 436
   },
   "tweets/261127-0313-add-tweet-with-media-gold-has-held-value.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-11-30T15:00:00.000Z",
-    "queuedAt": "2026-11-27T23:01:54.741Z"
+    "queuedAt": "2026-11-27T23:01:54.741Z",
+    "claimedAt": "2026-11-30T15:01:05.439Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/141941355286",
+    "publishedAt": "2026-11-30T15:01:06.960Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2127417643670122766",
+      "https://x.com/eth_classic/status/2127417645314236784"
+    ],
+    "pullRequest": 437
   },
   "tweets/261127-0322-add-tweet-with-media-scarce-like-gold-2107m.tweet": {
     "status": "published",
