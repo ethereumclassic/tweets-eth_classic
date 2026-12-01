@@ -1088,5 +1088,10 @@
     "status": "pending",
     "scheduled": "2026-12-02T16:00:00.000Z",
     "queuedAt": "2026-12-01T04:54:17.453Z"
+  },
+  "tweets/261201-0114-add-tweet-with-media-the-best-of-both.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-03T16:00:00.000Z",
+    "queuedAt": "2026-12-01T04:54:28.784Z"
   }
 }
