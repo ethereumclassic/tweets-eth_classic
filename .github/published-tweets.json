@@ -1080,9 +1080,16 @@
     "pullRequest": 442
   },
   "tweets/261201-0042-add-tweet-with-media-december-2026-still-evm.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-01T16:00:00.000Z",
-    "queuedAt": "2026-12-01T04:54:07.728Z"
+    "queuedAt": "2026-12-01T04:54:07.728Z",
+    "claimedAt": "2026-12-01T16:01:07.531Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/142780279237",
+    "publishedAt": "2026-12-01T16:01:08.790Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2127795139993104527"
+    ],
+    "pullRequest": 443
   },
   "tweets/261201-0049-add-tweet-with-media-5-4-32-256.tweet": {
     "status": "pending",
