@@ -1104,8 +1104,15 @@
     "pullRequest": 444
   },
   "tweets/261201-0114-add-tweet-with-media-the-best-of-both.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-03T16:00:00.000Z",
-    "queuedAt": "2026-12-01T04:54:28.784Z"
+    "queuedAt": "2026-12-01T04:54:28.784Z",
+    "claimedAt": "2026-12-03T16:01:08.261Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/144392398310",
+    "publishedAt": "2026-12-03T16:01:09.401Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2128519918161101044"
+    ],
+    "pullRequest": 445
   }
 }
