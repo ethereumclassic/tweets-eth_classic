@@ -1,0 +1,20 @@
+---
+media:
+  - file: 261204-0101-add-tweet-with-media-verifriday-005-the-newest.png
+schedule: 2026-12-04T16:00:00.000Z
+---
+
+#VeriFriday-005
+
+The newest block in this query was 8 minutes old.
+
+Every ETC block, transaction and contract since block 0, in Google BigQuery via @classix_dev.
+
+Plain SQL. First 1 TiB of queries a month is free.
+
+What would you query first? 👇
+
+---
+
+The story behind it: https://classix.dev/etc-in-bigquery
+Query it yourself: https://console.cloud.google.com/bigquery?p=classix-etc-data&d=crypto_ethereum_classic&page=dataset
