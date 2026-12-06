@@ -9,7 +9,9 @@ on:
   push:
     branches:
       - main
-  pull_request_target:
+  # `pull_request`, not `pull_request_target`: GitHub blocks the latter on
+  # public repositories by default, and the preview needs no secrets
+  pull_request:
     branches:
       - main
 
@@ -30,7 +32,7 @@ jobs:
   preview:
     name: Preview
     runs-on: ubuntu-latest
-    if: github.event_name == 'pull_request_target'
+    if: github.event_name == 'pull_request'
     permissions:
       contents: read
       pull-requests: write
@@ -44,6 +46,9 @@ jobs:
         uses: IstoraMandiri/twitter-together@f2457b0f3836b7c978404f2dc4d33e18c0e9883f # main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # comment the preview on the pull request. A pull request from a
+          # fork gets a read-only token, so its preview goes to the job log
+          ENABLE_COMMENTS: ${{ github.event.pull_request.head.repo.fork == false && '1' || '' }}
 
   tweet:
     name: Tweet
