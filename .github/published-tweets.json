@@ -1128,8 +1128,15 @@
     "pullRequest": 449
   },
   "tweets/261204-0120-add-tweet-with-media-programmable-digital-gold-three.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-07T15:00:00.000Z",
-    "queuedAt": "2026-12-06T01:03:24.948Z"
+    "queuedAt": "2026-12-06T01:03:24.948Z",
+    "claimedAt": "2026-12-07T15:01:07.100Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/146731720577",
+    "publishedAt": "2026-12-07T15:01:08.272Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2129954365385453838"
+    ],
+    "pullRequest": 450
   }
 }
