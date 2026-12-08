@@ -1140,9 +1140,16 @@
     "pullRequest": 450
   },
   "tweets/261207-0317-add-tweet-with-media-immutable-doesnt-mean-frozen.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-08T15:00:00.000Z",
-    "queuedAt": "2026-12-08T02:56:59.415Z"
+    "queuedAt": "2026-12-08T02:56:59.415Z",
+    "claimedAt": "2026-12-08T15:01:04.261Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/147554808711",
+    "publishedAt": "2026-12-08T15:01:05.545Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2130316741842456916"
+    ],
+    "pullRequest": 452
   },
   "tweets/261208-0151-add-tweet-with-media-bitcoin-showed-money-can.tweet": {
     "status": "pending",
