@@ -1148,5 +1148,10 @@
     "status": "pending",
     "scheduled": "2026-12-09T15:00:00.000Z",
     "queuedAt": "2026-12-08T02:57:11.091Z"
+  },
+  "tweets/261208-0227-add-tweet-with-media-this-week-ethereum-classics.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-10T15:00:00.000Z",
+    "queuedAt": "2026-12-08T02:57:16.584Z"
   }
 }
