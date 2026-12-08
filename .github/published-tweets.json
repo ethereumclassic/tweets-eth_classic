@@ -1143,5 +1143,10 @@
     "status": "pending",
     "scheduled": "2026-12-08T15:00:00.000Z",
     "queuedAt": "2026-12-08T02:56:59.415Z"
+  },
+  "tweets/261208-0151-add-tweet-with-media-bitcoin-showed-money-can.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-09T15:00:00.000Z",
+    "queuedAt": "2026-12-08T02:57:11.091Z"
   }
 }
