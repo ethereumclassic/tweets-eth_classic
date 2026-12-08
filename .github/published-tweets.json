@@ -1153,5 +1153,10 @@
     "status": "pending",
     "scheduled": "2026-12-10T15:00:00.000Z",
     "queuedAt": "2026-12-08T02:57:16.584Z"
+  },
+  "tweets/261208-0246-add-tweet-with-media-verifriday-005-9-years.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-11T15:00:00.000Z",
+    "queuedAt": "2026-12-08T02:57:30.407Z"
   }
 }
