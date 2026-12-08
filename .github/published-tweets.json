@@ -1138,5 +1138,10 @@
       "https://x.com/eth_classic/status/2129954365385453838"
     ],
     "pullRequest": 450
+  },
+  "tweets/261207-0317-add-tweet-with-media-immutable-doesnt-mean-frozen.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-08T15:00:00.000Z",
+    "queuedAt": "2026-12-08T02:56:59.415Z"
   }
 }
