@@ -1,0 +1,15 @@
+---
+media:
+  - file: 261208-0246-add-tweet-with-media-verifriday-005-9-years.png
+schedule: 2026-12-11T15:00:00.000Z
+---
+
+#VeriFriday 005
+
+9 years ago today, block 5,000,000 brought ETC's first block reward cut. 
+
+This query reads every era's reward straight from chain data: six eras, five cuts, each 5,000,000 blocks apart.
+
+Every ETC block, transaction and contract since block 0, in Google BigQuery via @classix_dev.
+
+What would you check next? 👇
