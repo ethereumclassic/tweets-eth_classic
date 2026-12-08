@@ -1,0 +1,17 @@
+---
+schedule: 2026-12-09T00:00:00.000Z
+---
+
+Ethereum Classic has a proposed pathway to post-quantum accounts, built in the open by ETC contributors, Classix developers and community members.
+
+It splits the work into two upgrades.
+
+Fork 1, Groundwork (target Q1 2027)
+Prepares the network for post-quantum signatures. Proposes EIP-1559 with a base fee of zero, among other changes.
+
+Fork 2, Post-quantum accounts (date TBD)
+Adds post-quantum accounts to ETC.
+
+This is a proposal under open public review, and details can change. Follow the process and discussion in the hub below.
+
+https://pq.classix.dev/
