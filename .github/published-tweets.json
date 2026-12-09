@@ -1152,9 +1152,16 @@
     "pullRequest": 452
   },
   "tweets/261208-0151-add-tweet-with-media-bitcoin-showed-money-can.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-09T15:00:00.000Z",
-    "queuedAt": "2026-12-08T02:57:11.091Z"
+    "queuedAt": "2026-12-08T02:57:11.091Z",
+    "claimedAt": "2026-12-09T15:01:05.482Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/148399021742",
+    "publishedAt": "2026-12-09T15:01:06.772Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2130679134871302164"
+    ],
+    "pullRequest": 453
   },
   "tweets/261208-0227-add-tweet-with-media-this-week-ethereum-classics.tweet": {
     "status": "pending",
