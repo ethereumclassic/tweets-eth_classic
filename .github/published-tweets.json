@@ -1191,5 +1191,10 @@
       "https://x.com/eth_classic/status/2130822575257485383"
     ],
     "pullRequest": 457
+  },
+  "tweets/261210-2241-add-retweet-yifiio-yifi-swap-now-supports-etc.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-10T23:30:00.000Z",
+    "queuedAt": "2026-12-10T23:53:21.360Z"
   }
 }
