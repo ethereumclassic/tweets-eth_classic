@@ -1164,9 +1164,16 @@
     "pullRequest": 453
   },
   "tweets/261208-0227-add-tweet-with-media-this-week-ethereum-classics.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-10T15:00:00.000Z",
-    "queuedAt": "2026-12-08T02:57:16.584Z"
+    "queuedAt": "2026-12-08T02:57:16.584Z",
+    "claimedAt": "2026-12-10T15:01:06.994Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/149252711986",
+    "publishedAt": "2026-12-10T15:01:08.146Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2131041528415957353"
+    ],
+    "pullRequest": 454
   },
   "tweets/261208-0246-add-tweet-with-media-verifriday-005-9-years.tweet": {
     "status": "pending",
