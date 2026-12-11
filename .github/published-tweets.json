@@ -1176,9 +1176,16 @@
     "pullRequest": 454
   },
   "tweets/261208-0246-add-tweet-with-media-verifriday-005-9-years.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-11T15:00:00.000Z",
-    "queuedAt": "2026-12-08T02:57:30.407Z"
+    "queuedAt": "2026-12-08T02:57:30.407Z",
+    "claimedAt": "2026-12-11T15:01:05.542Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/150065973442",
+    "publishedAt": "2026-12-11T15:01:06.596Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2131403909751291930"
+    ],
+    "pullRequest": 455
   },
   "tweets/261208-2315-add-tweet-attention-all-etc-builders-miners-stakeholders.tweet": {
     "status": "published",
