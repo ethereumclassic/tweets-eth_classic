@@ -1193,8 +1193,15 @@
     "pullRequest": 457
   },
   "tweets/261210-2241-add-retweet-yifiio-yifi-swap-now-supports-etc.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-10T23:30:00.000Z",
-    "queuedAt": "2026-12-10T23:53:21.360Z"
+    "queuedAt": "2026-12-10T23:53:21.360Z",
+    "claimedAt": "2026-12-11T00:01:02.157Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/149620057148",
+    "publishedAt": "2026-12-11T00:01:02.679Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2131177401249898847"
+    ],
+    "pullRequest": 458
   }
 }
