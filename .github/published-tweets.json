@@ -1215,5 +1215,10 @@
     "status": "pending",
     "scheduled": "2026-12-13T17:00:00.000Z",
     "queuedAt": "2026-12-12T13:06:15.308Z"
+  },
+  "tweets/261212-0217-add-tweet-with-media-things-that-were-supposed.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-14T16:00:00.000Z",
+    "queuedAt": "2026-12-12T16:38:06.915Z"
   }
 }
