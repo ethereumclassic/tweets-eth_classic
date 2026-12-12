@@ -1,0 +1,15 @@
+---
+media:
+  - url: https://j622rntkgw7nlcri.public.blob.vercel-storage.com/uploads/c5G7rR1eR8Ytjrty/mwlm3q4m/etccc-64-clip-1-why-etc-is-well-placed.mp4
+schedule: 2026-12-13T17:00:00.000Z
+---
+
+Your weekend listen 🎧
+
+On ETC Community Call #64, contributors, devs and client maintainers went through a draft path to a quantum-safe ETC.
+
+→ ETC is in a very unique position for PQAI
+→ PoW is hash-based, so only signatures need replacing
+→ Fork 1 is groundwork with nothing quantum. Fork 2 brings post-quantum accounts with leanSPHINCS signatures.
+
+Full call in the reply.
