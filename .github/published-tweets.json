@@ -1210,5 +1210,10 @@
       "https://x.com/eth_classic/status/2131177401249898847"
     ],
     "pullRequest": 458
+  },
+  "tweets/261212-0136-add-tweet-with-media-your-weekend-listen-on.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-13T17:00:00.000Z",
+    "queuedAt": "2026-12-12T13:06:15.308Z"
   }
 }
