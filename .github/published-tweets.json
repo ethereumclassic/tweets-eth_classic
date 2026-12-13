@@ -1212,9 +1212,17 @@
     "pullRequest": 458
   },
   "tweets/261212-0136-add-tweet-with-media-your-weekend-listen-on.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-13T17:00:00.000Z",
-    "queuedAt": "2026-12-12T13:06:15.308Z"
+    "queuedAt": "2026-12-12T13:06:15.308Z",
+    "claimedAt": "2026-12-13T17:01:05.567Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/151155203763",
+    "publishedAt": "2026-12-13T17:01:10.911Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2132158901529591972",
+      "https://x.com/eth_classic/status/2132158903182053475"
+    ],
+    "pullRequest": 460
   },
   "tweets/261212-0217-add-tweet-with-media-things-that-were-supposed.tweet": {
     "status": "pending",
