@@ -49,6 +49,8 @@ jobs:
   publish:
     name: Publish due tweets
     runs-on: ubuntu-latest
+    # the Twitter keys live in this environment, which only main can use
+    environment: twitter
     permissions:
       contents: write # the queue on the published-tweets branch
       checks: write # publication records
