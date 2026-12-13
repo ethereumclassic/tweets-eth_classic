@@ -54,6 +54,8 @@ jobs:
     name: Tweet
     runs-on: ubuntu-latest
     if: github.event_name == 'push'
+    # the Twitter keys live in this environment, which only main can use
+    environment: twitter
     permissions:
       contents: write # commit comments with the tweet URLs / errors
       pull-requests: write # the same on the merged pull request
