@@ -1225,9 +1225,16 @@
     "pullRequest": 460
   },
   "tweets/261212-0217-add-tweet-with-media-things-that-were-supposed.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-14T16:00:00.000Z",
-    "queuedAt": "2026-12-12T16:38:06.915Z"
+    "queuedAt": "2026-12-12T16:38:06.915Z",
+    "claimedAt": "2026-12-14T16:01:07.696Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/151793350372",
+    "publishedAt": "2026-12-14T16:01:08.773Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2132506181990056227"
+    ],
+    "pullRequest": 461
   },
   "tweets/261213-2232-add-tweet-with-media-in-an-industry-obsessed.tweet": {
     "status": "published",
