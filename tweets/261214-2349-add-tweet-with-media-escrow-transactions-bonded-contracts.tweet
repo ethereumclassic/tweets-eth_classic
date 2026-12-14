@@ -1,0 +1,13 @@
+---
+media:
+  - file: 261214-2349-add-tweet-with-media-escrow-transactions-bonded-contracts.png
+schedule: 2026-12-16T15:00:00.000Z
+---
+
+"Escrow transactions, bonded contracts, third party arbitration."
+
+Satoshi designed all three to work with Bitcoin script.
+
+Ethereum took it further with Turing-complete contracts.
+
+Ethereum Classic runs them on layer 1, secured by proof of work, with a post-quantum path is being prepared. ☘️
