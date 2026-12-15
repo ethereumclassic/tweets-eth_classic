@@ -1,0 +1,16 @@
+---
+media:
+  - url: https://j622rntkgw7nlcri.public.blob.vercel-storage.com/uploads/1Jymffdw9aZ3CvHA/b5h7j165/etccc-64-clip-2-the-two-fork-plan.mp4
+schedule: 2026-12-17T15:00:00.000Z
+---
+
+ETC Community Call #64 walked through the draft path to post-quantum accounts. Two forks.
+
+→ Fork 1: the primitives Fork 2 needs, with the basefee set to zero. A client diversity push to cut the risk of a single client's bugs.
+
+Testnet first, mainnet shortly after.
+
+→ Fork 2: the post-quantum specs. Work continues in parallel, and it deploys after Fork 1.
+
+Listen to the full call, where ETC contributors, devs and client maintainers walk through the path to a quantum-safe ETC 🎧
+https://www.youtube.com/watch?v=tkcECw8fCms&t=510s
