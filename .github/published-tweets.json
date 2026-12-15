@@ -1247,5 +1247,10 @@
       "https://x.com/eth_classic/status/2132460902590877872"
     ],
     "pullRequest": 466
+  },
+  "tweets/261215-0121-add-tweet-your-weekend-listen-last-week-on.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-20T16:00:00.000Z",
+    "queuedAt": "2026-12-15T08:33:43.429Z"
   }
 }
