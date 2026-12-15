@@ -1248,6 +1248,11 @@
     ],
     "pullRequest": 466
   },
+  "tweets/261215-0107-add-tweet-with-media-bitcoin-keeps-its-base.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-19T16:00:00.000Z",
+    "queuedAt": "2026-12-15T08:34:09.215Z"
+  },
   "tweets/261215-0121-add-tweet-your-weekend-listen-last-week-on.tweet": {
     "status": "pending",
     "scheduled": "2026-12-20T16:00:00.000Z",
