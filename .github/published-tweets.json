@@ -1267,5 +1267,10 @@
     "status": "pending",
     "scheduled": "2026-12-20T16:00:00.000Z",
     "queuedAt": "2026-12-15T08:33:43.429Z"
+  },
+  "tweets/261215-0128-add-tweet.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-15T08:00:00.000Z",
+    "queuedAt": "2026-12-16T01:08:17.629Z"
   }
 }
