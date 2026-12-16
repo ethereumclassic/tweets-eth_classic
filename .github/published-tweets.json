@@ -1249,9 +1249,16 @@
     "pullRequest": 466
   },
   "tweets/261214-2349-add-tweet-with-media-escrow-transactions-bonded-contracts.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-16T15:00:00.000Z",
-    "queuedAt": "2026-12-15T08:34:43.312Z"
+    "queuedAt": "2026-12-15T08:34:43.312Z",
+    "claimedAt": "2026-12-16T15:01:11.566Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/153524469634",
+    "publishedAt": "2026-12-16T15:01:12.747Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2133215874811318344"
+    ],
+    "pullRequest": 467
   },
   "tweets/261215-0055-add-tweet-with-media-etc-community-call-64.tweet": {
     "status": "pending",
