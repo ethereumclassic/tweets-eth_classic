@@ -1269,8 +1269,15 @@
     "queuedAt": "2026-12-15T08:33:43.429Z"
   },
   "tweets/261215-0128-add-tweet.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-15T08:00:00.000Z",
-    "queuedAt": "2026-12-16T01:08:17.629Z"
+    "queuedAt": "2026-12-16T01:08:17.629Z",
+    "claimedAt": "2026-12-16T01:31:02.076Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/153072594805",
+    "publishedAt": "2026-12-16T01:31:02.428Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2133011989106413842"
+    ],
+    "pullRequest": 471
   }
 }
