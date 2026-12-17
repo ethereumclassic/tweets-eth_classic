@@ -1261,9 +1261,16 @@
     "pullRequest": 467
   },
   "tweets/261215-0055-add-tweet-with-media-etc-community-call-64.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-17T15:00:00.000Z",
-    "queuedAt": "2026-12-15T08:34:20.329Z"
+    "queuedAt": "2026-12-15T08:34:20.329Z",
+    "claimedAt": "2026-12-17T15:01:05.618Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/154407710846",
+    "publishedAt": "2026-12-17T15:01:09.395Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2133578249053573493"
+    ],
+    "pullRequest": 468
   },
   "tweets/261215-0107-add-tweet-with-media-bitcoin-keeps-its-base.tweet": {
     "status": "pending",
