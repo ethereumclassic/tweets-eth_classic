@@ -1288,8 +1288,15 @@
     "pullRequest": 471
   },
   "tweets/261216-0352-add-reply-himpool-thank-you-for-supporting-proof.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-16T04:30:00.000Z",
-    "queuedAt": "2026-12-17T01:05:17.007Z"
+    "queuedAt": "2026-12-17T01:05:17.007Z",
+    "claimedAt": "2026-12-17T01:31:04.622Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/153963518214",
+    "publishedAt": "2026-12-17T01:31:05.073Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2133374387940172180"
+    ],
+    "pullRequest": 472
   }
 }
