@@ -1273,9 +1273,17 @@
     "pullRequest": 468
   },
   "tweets/261215-0107-add-tweet-with-media-bitcoin-keeps-its-base.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-19T16:00:00.000Z",
-    "queuedAt": "2026-12-15T08:34:09.215Z"
+    "queuedAt": "2026-12-15T08:34:09.215Z",
+    "claimedAt": "2026-12-19T16:01:09.179Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/155846727020",
+    "publishedAt": "2026-12-19T16:01:10.802Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2134318128494485830",
+      "https://x.com/eth_classic/status/2134318130226737277"
+    ],
+    "pullRequest": 469
   },
   "tweets/261215-0121-add-tweet-your-weekend-listen-last-week-on.tweet": {
     "status": "pending",
