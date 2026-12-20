@@ -1286,9 +1286,16 @@
     "pullRequest": 469
   },
   "tweets/261215-0121-add-tweet-your-weekend-listen-last-week-on.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-20T16:00:00.000Z",
-    "queuedAt": "2026-12-15T08:33:43.429Z"
+    "queuedAt": "2026-12-15T08:33:43.429Z",
+    "claimedAt": "2026-12-20T16:01:07.792Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/156281096877",
+    "publishedAt": "2026-12-20T16:01:08.253Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2134680507279384740"
+    ],
+    "pullRequest": 470
   },
   "tweets/261215-0128-add-tweet.tweet": {
     "status": "published",
