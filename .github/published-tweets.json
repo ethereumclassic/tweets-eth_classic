@@ -1325,5 +1325,10 @@
     "status": "pending",
     "scheduled": "2026-12-21T15:00:00.000Z",
     "queuedAt": "2026-12-21T09:31:35.257Z"
+  },
+  "tweets/261221-0229-add-tweet-with-media-ethereum-classics-post-quantum.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-22T15:00:00.000Z",
+    "queuedAt": "2026-12-21T09:31:44.413Z"
   }
 }
