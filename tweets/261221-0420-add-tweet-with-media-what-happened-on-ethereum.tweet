@@ -1,0 +1,21 @@
+---
+media:
+  - url: https://j622rntkgw7nlcri.public.blob.vercel-storage.com/uploads/4krq8PfYlwEjxwMQ/uve2gyil/pqai-pathway-ethereum-classic-community-call-64.mp4
+schedule: 2026-12-26T16:00:00.000Z
+---
+
+What happened on Ethereum Classic's Community Call #64:
+
+Client maintainers and devs converged on two forks for a post-quantum path.
+
+→ Fork 1: groundwork, with nothing quantum in it
+→ Fork 2: frame transactions, following Hegotá
+→ Base fee pinned at zero, miners keep the whole fee ⛏️
+
+What comes next, as targets:
+
+→ Devnet: within weeks
+→ Testnet: rough target, mid-February
+→ Mainnet, Fork 1: if the testnet goes well, no date set
+
+Call #65 is early next week.
