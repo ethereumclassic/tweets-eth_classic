@@ -1322,9 +1322,16 @@
     "pullRequest": 472
   },
   "tweets/261221-0220-add-tweet-with-media-block-0-july-30.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-21T15:00:00.000Z",
-    "queuedAt": "2026-12-21T09:31:35.257Z"
+    "queuedAt": "2026-12-21T09:31:35.257Z",
+    "claimedAt": "2026-12-21T15:01:29.371Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/156870263513",
+    "publishedAt": "2026-12-21T15:01:30.312Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2135027888147910715"
+    ],
+    "pullRequest": 473
   },
   "tweets/261221-0229-add-tweet-with-media-ethereum-classics-post-quantum.tweet": {
     "status": "pending",
