@@ -1320,5 +1320,10 @@
       "https://x.com/eth_classic/status/2133374387940172180"
     ],
     "pullRequest": 472
+  },
+  "tweets/261221-0220-add-tweet-with-media-block-0-july-30.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-21T15:00:00.000Z",
+    "queuedAt": "2026-12-21T09:31:35.257Z"
   }
 }
