@@ -1,0 +1,18 @@
+---
+media:
+  - file: 261221-0229-add-tweet-with-media-ethereum-classics-post-quantum.png
+schedule: 2026-12-22T15:00:00.000Z
+---
+
+Ethereum Classic's post-quantum path is now three formal ECIPs.
+
+After Community Call #64 laid out the path two weeks ago, it was written up as drafts and merged into formal ECIPs on Dec 19:
+
+→ ECIP-1131: Zero Base Fee
+→ ECIP-1132: Fork 1, code-named Wasp, the groundwork
+→ ECIP-1133: Fork 2, code-named Stinger, frame transactions
+
+All drafts. All open for comment.
+
+Holiday reading 🎄👇
+https://github.com/orgs/ethereumclassic/discussions/593
