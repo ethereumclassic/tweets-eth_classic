@@ -1,0 +1,15 @@
+---
+media:
+  - file: 261221-0258-add-tweet-with-media-last-week-ethereum-scheduled.png
+schedule: 2026-12-23T16:00:00.000Z
+---
+
+Last week, Ethereum scheduled a way to retire an old private key without changing your address. 🔑
+
+EIP-7851 is now in Hegotá's scope. An account hands control to wallet code, and its original ECDSA key switches off for good.
+
+Stinger (ECIP-1133), the second fork in Ethereum Classic's draft post-quantum path, proposes adopting it too.
+
+Same address. Same transaction format on both chains, so wallets and tools carry over.
+
+Still a draft. No activation date. ☘️
