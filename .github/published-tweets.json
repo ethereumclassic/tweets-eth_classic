@@ -1358,9 +1358,16 @@
     "pullRequest": 475
   },
   "tweets/261221-0313-add-tweet-with-media-bitcoins-brilliant-invention-was.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-24T15:00:00.000Z",
-    "queuedAt": "2026-12-21T09:31:54.948Z"
+    "queuedAt": "2026-12-21T09:31:54.948Z",
+    "claimedAt": "2026-12-24T15:01:11.622Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/159520393213",
+    "publishedAt": "2026-12-24T15:01:12.849Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2136114978251747474"
+    ],
+    "pullRequest": 477
   },
   "tweets/261221-0328-add-tweet-with-media-to-the-miners-on.tweet": {
     "status": "pending",
