@@ -1373,8 +1373,15 @@
     "queuedAt": "2026-12-22T01:03:03.634Z"
   },
   "tweets/261222-2235-add-tweet-attention-all-etc-builders-miners-stakeholders.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-23T14:00:00.000Z",
-    "queuedAt": "2026-12-24T02:48:38.226Z"
+    "queuedAt": "2026-12-24T02:48:38.226Z",
+    "claimedAt": "2026-12-24T03:01:08.907Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/159144774383",
+    "publishedAt": "2026-12-24T03:01:09.331Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2135933770133827732"
+    ],
+    "pullRequest": 480
   }
 }
