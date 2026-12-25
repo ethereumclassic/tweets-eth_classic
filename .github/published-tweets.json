@@ -1370,9 +1370,16 @@
     "pullRequest": 477
   },
   "tweets/261221-0328-add-tweet-with-media-to-the-miners-on.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-25T15:00:00.000Z",
-    "queuedAt": "2026-12-21T09:31:58.928Z"
+    "queuedAt": "2026-12-21T09:31:58.928Z",
+    "claimedAt": "2026-12-25T15:01:09.023Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/160152622782",
+    "publishedAt": "2026-12-25T15:01:09.885Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2136477354021265408"
+    ],
+    "pullRequest": 478
   },
   "tweets/261221-0420-add-tweet-with-media-what-happened-on-ethereum.tweet": {
     "status": "pending",
