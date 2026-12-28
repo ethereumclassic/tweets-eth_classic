@@ -1418,8 +1418,15 @@
     "pullRequest": 480
   },
   "tweets/261228-0053-add-tweet-with-media-26000000-blocks-11-years.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-28T16:00:00.000Z",
-    "queuedAt": "2026-12-28T06:03:48.814Z"
+    "queuedAt": "2026-12-28T06:03:48.814Z",
+    "claimedAt": "2026-12-28T16:01:11.445Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/161853160316",
+    "publishedAt": "2026-12-28T16:01:12.760Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2137579628520722560"
+    ],
+    "pullRequest": 482
   }
 }
