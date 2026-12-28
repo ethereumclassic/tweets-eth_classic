@@ -1358,9 +1358,16 @@
     "pullRequest": 475
   },
   "tweets/261221-0258-add-tweet-with-media-last-week-ethereum-scheduled.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-23T16:00:00.000Z",
-    "queuedAt": "2026-12-28T00:13:25.312Z"
+    "queuedAt": "2026-12-28T00:13:25.312Z",
+    "claimedAt": "2026-12-28T00:31:06.506Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/161404725560",
+    "publishedAt": "2026-12-28T00:31:07.803Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2137345565935513842"
+    ],
+    "pullRequest": 476
   },
   "tweets/261221-0313-add-tweet-with-media-bitcoins-brilliant-invention-was.tweet": {
     "status": "published",
