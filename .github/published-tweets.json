@@ -1357,6 +1357,11 @@
     ],
     "pullRequest": 475
   },
+  "tweets/261221-0258-add-tweet-with-media-last-week-ethereum-scheduled.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-23T16:00:00.000Z",
+    "queuedAt": "2026-12-28T00:13:25.312Z"
+  },
   "tweets/261221-0313-add-tweet-with-media-bitcoins-brilliant-invention-was.tweet": {
     "status": "published",
     "scheduled": "2026-12-24T15:00:00.000Z",
