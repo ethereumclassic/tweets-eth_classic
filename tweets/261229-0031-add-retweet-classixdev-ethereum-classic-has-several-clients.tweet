@@ -1,0 +1,10 @@
+---
+retweet: https://x.com/classix_dev/status/2135757069051429140
+schedule: 2026-12-29T16:30:00.000Z
+---
+
+Ethereum Classic has several clients, each with its own setup. etc-nix from Classix brings them into one toolkit, with three parts:
+
+• Deploy: ready-made setups for six clients
+• Test: devnet, fuzzing and chain replay for four
+• Operate: monitoring, templates and notes
