@@ -1434,6 +1434,11 @@
     "scheduled": "2026-12-30T16:00:00.000Z",
     "queuedAt": "2026-12-31T02:28:50.875Z"
   },
+  "tweets/261229-0155-add-tweet-with-media-last-day-of-2026.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-31T16:00:00.000Z",
+    "queuedAt": "2026-12-31T02:28:57.726Z"
+  },
   "tweets/261229-0258-add-tweet-with-media-18-years-ago-today.tweet": {
     "status": "pending",
     "scheduled": "2027-01-03T15:30:00.000Z",
