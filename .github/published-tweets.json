@@ -1430,9 +1430,16 @@
     "pullRequest": 482
   },
   "tweets/261228-2351-add-tweet-etc-community-call-65-highlights-wasp.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2026-12-30T16:00:00.000Z",
-    "queuedAt": "2026-12-31T02:28:50.875Z"
+    "queuedAt": "2026-12-31T02:28:50.875Z",
+    "claimedAt": "2026-12-31T02:31:06.260Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/163729095293",
+    "publishedAt": "2026-12-31T02:31:06.739Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2138462924544847951"
+    ],
+    "pullRequest": 483
   },
   "tweets/261229-0155-add-tweet-with-media-last-day-of-2026.tweet": {
     "status": "pending",
