@@ -1441,6 +1441,11 @@
     ],
     "pullRequest": 483
   },
+  "tweets/261229-0031-add-retweet-classixdev-ethereum-classic-has-several-clients.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-29T16:30:00.000Z",
+    "queuedAt": "2026-12-31T22:56:26.450Z"
+  },
   "tweets/261229-0155-add-tweet-with-media-last-day-of-2026.tweet": {
     "status": "published",
     "scheduled": "2026-12-31T16:00:00.000Z",
