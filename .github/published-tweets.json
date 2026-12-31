@@ -1428,5 +1428,10 @@
       "https://x.com/eth_classic/status/2137579628520722560"
     ],
     "pullRequest": 482
+  },
+  "tweets/261228-2351-add-tweet-etc-community-call-65-highlights-wasp.tweet": {
+    "status": "pending",
+    "scheduled": "2026-12-30T16:00:00.000Z",
+    "queuedAt": "2026-12-31T02:28:50.875Z"
   }
 }
