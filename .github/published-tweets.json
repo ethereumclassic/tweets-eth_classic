@@ -1471,8 +1471,15 @@
     "queuedAt": "2026-12-31T02:28:55.460Z"
   },
   "tweets/261229-0422-add-tweet-with-media-happy-new-year-from.tweet": {
-    "status": "pending",
+    "status": "published",
     "scheduled": "2027-01-01T16:00:00.000Z",
-    "queuedAt": "2026-12-31T02:29:15.635Z"
+    "queuedAt": "2026-12-31T02:29:15.635Z",
+    "claimedAt": "2027-01-01T16:01:07.711Z",
+    "record": "https://github.com/ethereumclassic/tweets-eth_classic/runs/164626595486",
+    "publishedAt": "2027-01-01T16:01:08.938Z",
+    "urls": [
+      "https://x.com/eth_classic/status/2139029164267044899"
+    ],
+    "pullRequest": 487
   }
 }
